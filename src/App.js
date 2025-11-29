@@ -1,6 +1,11 @@
 import { useState } from "react";
 import "./App.css";
-
+import "./App.jsx"
+import { Card } from "./App.jsx";
+import { Button } from "./App.jsx";
+import { UserInfo } from "./App.jsx";
+import { Salom } from "./App.jsx";
+import { Counter } from "./App.jsx";
 function App() {
 
   const [salom, setSalom] = useState([
@@ -33,7 +38,12 @@ function App() {
           </div>
         ))}
       </div>
-
+      <Card/>
+      <Button/>
+      <UserInfo/>
+      <Salom name="Ali" />
+      <Salom name="Vali" />
+      <Counter/>
       <div className="list">  
         {ism.map((sat) => (
           <div className="card" key={sat.id}>
